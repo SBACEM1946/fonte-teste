@@ -1,0 +1,85 @@
+/* autocomplete tagsinput*/
+.label-info {
+    background-color: #5bc0de;
+    display: inline-block;
+    padding: 0.2em 0.6em 0.3em;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 1;
+    color: #fff;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    border-radius: 0.25em;
+}
+
+.modal-dialog {
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    overflow-y: initial !important;
+}
+
+.modal-body{
+    height: 80vh;
+    overflow-y: auto;
+}
+.modal-content {
+    height: 95%;
+    width: 100%;
+    border-radius: 0;
+}
+
+.bd-example-modal-lg .modal-dialog{
+    display: table;
+    position: relative;
+    margin: 0 auto;
+    top: calc(50% - 24px);
+}
+
+.bd-example-modal-lg .modal-dialog .modal-content{
+    background-color: transparent;
+    border: none;
+}
+pre {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    text-align: justify;
+}
+
+.overlay{
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    background: rgba(255,255,255,0.8) url('/associado/img/aguarde.gif') center no-repeat;
+}
+/* Turn off scrollbar when body element has the loading class */
+body.loading{
+    overflow: hidden;
+}
+/* Make spinner image visible when body element has the loading class */
+body.loading .overlay{
+    display: block;
+}
+
+.campo-desativado {
+    color: #777; /* Define a cor do texto como cinza */
+    background-color: #f5f5f5; /* Define o plano de fundo como cinza claro */
+    opacity: 0.6; /* Define a opacidade para dar uma sensação de desativado */
+    pointer-events: none; /* Impede eventos do mouse para simular readonly */
+}
+
+@media print {
+    .modal {
+        position: absolute;
+        left: 0;
+        top: 0;
+        margin: 0;
+        padding: 0;
+        overflow: visible!important;
+    }
+}
